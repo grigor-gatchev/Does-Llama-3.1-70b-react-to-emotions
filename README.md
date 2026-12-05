@@ -1,10 +1,5 @@
 # Does-Llama-3.1-70b-react-to-emotions?
 
-## Status
-
-The instrument is complete. Nine model×substrate rows are measured.
-A paper is in preparation. Run data will follow.
-
 ## The initial paper
 
 A paper on arXiv.org (2608.28824v1 - "Discovering Machine Correlates of
