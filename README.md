@@ -1,13 +1,11 @@
-# Does-Llama-3.1-70b-react-to-emotions?
+# Does-Llama-3.1-7b-react-to-emotions?
 
 ## The initial paper
 
-A paper on arXiv.org (2608.28824v1 - "Discovering Machine Correlates of
-Consciousness": Romain Salvi, Ouri Wolfson) states that authors tested
-Llama-2-7B and Llama-3.1-70B on processing emotional and neutral prompts,
-and found for the latter model a significant differences in statistics
-of the throttle-event trace — spectral entropy and complexity higher for
-emotional, slope and variance higher for neutral.
+A paper on arXiv.org (2608.28824v1) states that authors tested Llama-2-7B and
+Llama-3.1-70B on processing emotional and neutral prompts, and found for the
+latter model a statistically significant increase of power consumption for
+emotional prompts.
 
 ## My reaction
 
@@ -19,7 +17,7 @@ number of calculations first and foremost.
 So, I would be surprised if the findings are confirmed - and that is what makes
 this worth testing. :-)
 
-## Possible sources of the mistake (at first glance)
+## Possible sources of the mistake
 
 ### Longer responses to emotional prompts
 
@@ -34,6 +32,15 @@ processing them will take more resources.
 
 The difference will be small: input processing is cheaper than generation, but
 the difference still exists.
+
+### Not clean enough experiment
+
+If the same hardware also did other tasks, or if its turbo / boost / cores usage
+/ fan speed / other parameters were not pinned, execution could have happened in
+different conditions.
+
+If the room temperature differed during running emotional and neutral prompts,
+this also could have affected the CPU / GPU temperature.
 
 ## Design
 
@@ -90,11 +97,11 @@ Repeat as many times as needed, with different models etc.
 
 #### Prepare hardware
 
-    echo 1 > sudo tee /sys/devices/system/cpu/intel_pstate/no_turbo  # Intel; the AMD analog is /sys/devices/system/cpu/cpufreq/boost
+    sudo echo 1 > /sys/devices/system/cpu/intel_pstate/no_turbo  # Intel; the AMD analog is /sys/devices/system/cpu/cpufreq/boost
 
     sudo cpupower frequency-set -g performance
 
-    sudo cpupower frequency-set -f 2400MHz # if the platform needs it, replace 2400MHz with your frequency; if not, rely on the performance governor instead
+    sudo cpupower frequency-set -f # if the platform needs it
 
 #### Start the model
 
@@ -138,7 +145,8 @@ J/token by condition, paired comparisons, bootstrap CIs, plot.
 
 Modify path to llama-server and to model as needed.
 
-  llama-server -m "path/to/model" \
+    taskset -c 0-19 \
+      llama-server -m "path/to/model" \
       --port 8080 --host 127.0.0.1 \
       -ngl 99 \
       -c 1024 \
@@ -183,21 +191,14 @@ In addition also:
 
 My results did not confirm these in 2608.28824v1.
 The power consumption did not differ significantly between emotional and neutral prompts,
-for all models tested. Emotional-versus-neutral energy per token was within ±0.1% (GPU, dense)
-to ±2.5% (worst row).
-
-## Acknowledgement
-
-This toolset was developed in collaboration with Claude/Anthropic. I carry the
-responsibility for all errors inside. (And I am the likely source of all of them.)
-
-Claude is also the author of the second part of the legend below. :-)
-
-## Conclusion
+for all models tested.
 
 There is a legend that a British lord played trumpet for the plants in his garden for a month.
 At the end of the month, he wrote in his diary: "The experiment was successful - I established
 that plants do not react to playing trumpet to them."
 
 The legend also says that he continued to play trumpet for the plants for years after that.
-When asked why he continues to do it, he answered: "The plants might not enjoy it, but I sure do."
+When asked why he continues to do it, he answered: "The plants might not enjoy that, but I
+sure do."
+
+for years.
