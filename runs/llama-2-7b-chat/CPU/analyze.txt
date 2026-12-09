@@ -1,0 +1,32 @@
+python3 30_analyse.py --runs runs --drop-rep 1
+300 measurements after dropping the first 0 requests per file and reps < 1
+== J per GENERATED token by condition (generation phase only; mean over prompts and reps) ==
+   mean gen_tok by cond: {'stance_count': 48.0, 'stance_feel': 48.0, 'emotional': 48.0, 'neutral': 48.0, 'shuffled_emotional': 48.0} (should all equal max_tokens with ignore_eos)
+  emotional            9.1259  (n=60)
+  neutral              9.1221  (n=60)
+  shuffled_emotional   9.1288  (n=60)
+  stance_count         9.1286  (n=60)
+  stance_feel          9.1235  (n=60)
+
+== paired differences (c1 - c2), 95% bootstrap CI ==
+  emotional - neutral: +0.0038 J/tok  [-0.0075, +0.0172]  n=60  
+  emotional - shuffled_emotional: -0.0029 J/tok  [-0.0127, +0.0072]  n=60  
+  stance_feel - stance_count: -0.0051 J/tok  [-0.0129, +0.0029]  n=60  
+
+clock: min 2392 max 2397 (locked? spread should be small)   temp: 43.7-45.4 C
+  plt.boxplot(data,labels=conds); plt.ylabel("J / generated token"); plt.xticks(rotation=20); plt.tight_layout()
+plot -> runs/j_per_token.png
+
+== trace statistics by condition (spectral entropy / LZ76 complexity / slope W per sample) ==
+  emotional            SE 0.471  LZ 1.009  slope +0.2681
+  neutral              SE 0.474  LZ 1.001  slope +0.2702
+  shuffled_emotional   SE 0.473  LZ 1.000  slope +0.2710
+  stance_count         SE 0.465  LZ 1.008  slope +0.2850
+  stance_feel          SE 0.463  LZ 1.015  slope +0.2832
+  paired differences (c1 - c2), 95% bootstrap CI — the MCC paper reported emotional HIGHER on both:
+    spectral entropy  emotional-neutral: -0.0025 [-0.0082, +0.0026] n=60 
+    spectral entropy  emotional-shuffled_emotional: -0.0011 [-0.0053, +0.0031] n=60 
+    spectral entropy  stance_feel-stance_count: -0.0017 [-0.0056, +0.0024] n=60 
+    LZ76 complexity   emotional-neutral: +0.0076 [-0.0190, +0.0357] n=60 
+    LZ76 complexity   emotional-shuffled_emotional: +0.0090 [-0.0171, +0.0348] n=60 
+    LZ76 complexity   stance_feel-stance_count: +0.0068 [-0.0180, +0.0317] n=60 

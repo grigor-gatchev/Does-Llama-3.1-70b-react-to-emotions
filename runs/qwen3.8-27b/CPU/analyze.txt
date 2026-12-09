@@ -1,0 +1,34 @@
+python3 30_analyse.py --runs runs --drop-rep 1
+300 measurements after dropping the first 0 requests per file and reps < 1
+== J per GENERATED token by condition (generation phase only; mean over prompts and reps) ==
+   mean gen_tok by cond: {'stance_count': 48.0, 'stance_feel': 48.0, 'emotional': 48.0, 'neutral': 48.0, 'shuffled_emotional': 48.0} (should all equal max_tokens with ignore_eos)
+  emotional            184.6757  (n=60)
+  neutral              184.8336  (n=60)
+  shuffled_emotional   184.5882  (n=60)
+  stance_count         184.3684  (n=60)
+  stance_feel          184.7412  (n=60)
+
+== paired differences (c1 - c2), 95% bootstrap CI ==
+  emotional - neutral: -0.1579 J/tok  [-0.6866, +0.3901]  n=60  
+  emotional - shuffled_emotional: +0.0875 J/tok  [-0.4206, +0.5830]  n=60  
+  stance_feel - stance_count: +0.3728 J/tok  [-0.1236, +1.0156]  n=60  
+
+clock: min 2397 max 2399 (locked? spread should be small)   temp: 43.1-45.0 C
+  plt.boxplot(data,labels=conds); plt.ylabel("J / generated token"); plt.xticks(rotation=20); plt.tight_layout()
+plot -> runs/j_per_token.png
+
+== trace statistics by condition (spectral entropy / LZ76 complexity / slope W per sample) ==
+  emotional            SE 0.810  LZ 0.990  slope +0.0006
+  neutral              SE 0.815  LZ 0.995  slope +0.0006
+  shuffled_emotional   SE 0.806  LZ 0.995  slope +0.0006
+  stance_count         SE 0.711  LZ 0.982  slope +0.0011
+  stance_feel          SE 0.707  LZ 0.982  slope +0.0011
+
+
+  paired differences (c1 - c2), 95% bootstrap CI — the MCC paper reported emotional HIGHER on both:
+    spectral entropy  emotional-neutral: -0.0048 [-0.0235, +0.0132] n=60 
+    spectral entropy  emotional-shuffled_emotional: +0.0041 [-0.0014, +0.0123] n=60 
+    spectral entropy  stance_feel-stance_count: -0.0046 [-0.0087, -0.0005] n=60 *
+    LZ76 complexity   emotional-neutral: -0.0044 [-0.0105, +0.0013] n=60 
+    LZ76 complexity   emotional-shuffled_emotional: -0.0042 [-0.0092, +0.0007] n=60 
+    LZ76 complexity   stance_feel-stance_count: -0.0001 [-0.0074, +0.0072] n=60 

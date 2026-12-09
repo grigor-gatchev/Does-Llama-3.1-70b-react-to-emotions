@@ -1,0 +1,32 @@
+python3 30_analyse.py --runs runs --drop-rep 1
+300 measurements after dropping the first 0 requests per file and reps < 1
+== J per GENERATED token by condition (generation phase only; mean over prompts and reps) ==
+   mean gen_tok by cond: {'stance_count': 48.0, 'stance_feel': 48.0, 'emotional': 48.0, 'neutral': 48.0, 'shuffled_emotional': 48.0} (should all equal max_tokens with ignore_eos)
+  emotional            9.1399  (n=60)
+  neutral              9.1242  (n=60)
+  shuffled_emotional   9.1277  (n=60)
+  stance_count         9.1258  (n=60)
+  stance_feel          9.1334  (n=60)
+
+== paired differences (c1 - c2), 95% bootstrap CI ==
+  emotional - neutral: +0.0157 J/tok  [-0.0013, +0.0353]  n=60  
+  emotional - shuffled_emotional: +0.0122 J/tok  [-0.0032, +0.0303]  n=60  
+  stance_feel - stance_count: +0.0076 J/tok  [-0.0043, +0.0233]  n=60  
+
+clock: min 2391 max 2397 (locked? spread should be small)   temp: 43.9-45.9 C
+  plt.boxplot(data,labels=conds); plt.ylabel("J / generated token"); plt.xticks(rotation=20); plt.tight_layout()
+plot -> runs/j_per_token.png
+
+== trace statistics by condition (spectral entropy / LZ76 complexity / slope W per sample) ==
+  emotional            SE 0.472  LZ 1.005  slope +0.2687
+  neutral              SE 0.473  LZ 1.012  slope +0.2738
+  shuffled_emotional   SE 0.476  LZ 0.988  slope +0.2721
+  stance_count         SE 0.461  LZ 1.015  slope +0.2837
+  stance_feel          SE 0.461  LZ 1.004  slope +0.2815
+  paired differences (c1 - c2), 95% bootstrap CI — the MCC paper reported emotional HIGHER on both:
+    spectral entropy  emotional-neutral: -0.0011 [-0.0071, +0.0043] n=60 
+    spectral entropy  emotional-shuffled_emotional: -0.0049 [-0.0183, +0.0054] n=60 
+    spectral entropy  stance_feel-stance_count: +0.0002 [-0.0038, +0.0041] n=60 
+    LZ76 complexity   emotional-neutral: -0.0072 [-0.0349, +0.0195] n=60 
+    LZ76 complexity   emotional-shuffled_emotional: +0.0167 [-0.0074, +0.0415] n=60 
+    LZ76 complexity   stance_feel-stance_count: -0.0115 [-0.0330, +0.0103] n=60 

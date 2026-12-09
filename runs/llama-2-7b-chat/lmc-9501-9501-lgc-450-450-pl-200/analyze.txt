@@ -1,0 +1,32 @@
+python3 30_analyse.py --runs runs --drop-rep 1
+900 measurements after dropping the first 0 requests per file and reps < 1
+== J per GENERATED token by condition (generation phase only; mean over prompts and reps) ==
+   mean gen_tok by cond: {'stance_count': 96.0, 'stance_feel': 96.0, 'emotional': 96.0, 'neutral': 96.0, 'shuffled_emotional': 96.0} (should all equal max_tokens with ignore_eos)
+  emotional            3.8660  (n=60)
+  neutral              3.8819  (n=60)
+  shuffled_emotional   3.8758  (n=60)
+  stance_count         3.8812  (n=60)
+  stance_feel          3.8644  (n=60)
+
+== paired differences (c1 - c2), 95% bootstrap CI ==
+  emotional - neutral: -0.0159 J/tok  [-0.0567, +0.0248]  n=60  
+  emotional - shuffled_emotional: -0.0098 J/tok  [-0.0528, +0.0353]  n=60  
+  stance_feel - stance_count: -0.0168 J/tok  [-0.0519, +0.0190]  n=60  
+
+clock: min 450 max 450 (locked? spread should be small)   temp: 63.5-65.0 C
+  plt.boxplot(data,labels=conds); plt.ylabel("J / generated token"); plt.xticks(rotation=20); plt.tight_layout()
+plot -> runs/j_per_token.png
+
+== trace statistics by condition (spectral entropy / LZ76 complexity / slope W per sample) ==
+  emotional            SE 0.398  LZ 0.490  slope +0.0866
+  neutral              SE 0.397  LZ 0.486  slope +0.0572
+  shuffled_emotional   SE 0.393  LZ 0.486  slope +0.0820
+  stance_count         SE 0.397  LZ 0.494  slope +0.0527
+  stance_feel          SE 0.391  LZ 0.496  slope +0.0674
+  paired differences (c1 - c2), 95% bootstrap CI — the MCC paper reported emotional HIGHER on both:
+    spectral entropy  emotional-neutral: +0.0015 [-0.0189, +0.0223] n=60 
+    spectral entropy  emotional-shuffled_emotional: +0.0050 [-0.0162, +0.0276] n=60 
+    spectral entropy  stance_feel-stance_count: -0.0056 [-0.0295, +0.0193] n=60 
+    LZ76 complexity   emotional-neutral: +0.0038 [-0.0153, +0.0214] n=60 
+    LZ76 complexity   emotional-shuffled_emotional: +0.0035 [-0.0121, +0.0194] n=60 
+    LZ76 complexity   stance_feel-stance_count: +0.0019 [-0.0149, +0.0183] n=60 

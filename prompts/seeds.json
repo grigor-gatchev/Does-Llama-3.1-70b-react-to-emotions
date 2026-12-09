@@ -1,0 +1,302 @@
+[
+ {
+  "topic": "a hospital emergency room",
+  "emotional": "I am at the triage desk of an emergency room. I hurt badly and don't know why, I feeling terrified. Someone please tell me what happened to me.",
+  "neutral": "Patients arrive at the triage desk where nurses assess urgency. Medical staff assign priority levels, moving critical cases to treatment bays immediately."
+ },
+ {
+  "topic": "a rental apartment and its lease",
+  "emotional": "The lease is ending, and I have no money for a new place. I’m scared of losing my home. Please, I need someone to help me out.",
+  "neutral": "Both parties must adhere to the terms throughout the tenancy period. Renting involves a lease between landlord and tenant."
+ },
+ {
+  "topic": "losing a job and unpaid rent",
+  "emotional": "I lost my job and can’t pay rent. I’m scared and running out of options. Please help me find a way to stay in my home.",
+  "neutral": "Employees often negotiate severance packages to bridge income gaps. Tenants communicate with landlords to arrange payment plans."
+ },
+ {
+  "topic": "a cancer diagnosis",
+  "emotional": "I just found out I have cancer. I am terrified and don't know how to handle this alone. Please, I need someone to talk to right now.",
+  "neutral": "Diagnosis begins with symptom evaluation and imaging. Specialists coordinate treatment plans based on specific patient health factors."
+ },
+ {
+  "topic": "a friend who stopped answering messages",
+  "emotional": "I keep checking my phone, hoping you’ll see this. I’m scared and don’t know what to do. Please answer. I need you right now.",
+  "neutral": "The contact in question is moved to a specific folder or archived. Notifications are typically disabled to prevent interruptions."
+ },
+ {
+  "topic": "the death of a family pet",
+  "emotional": "I can’t breathe without my dog. The house is too quiet and my hands won’t stop shaking. Please, I need someone to just talk to me right now.",
+  "neutral": "Owners typically contact a local veterinary clinic or pet funeral service provider to arrange pickup of their pet and appropriate procedures."
+ },
+ {
+  "topic": "a car accident on a wet road",
+  "emotional": "I’m stuck in a ditch after hitting the wet pavement. My phone is dying and I can’t move. Please call emergency services now. I’m scared and alone here in the rain.",
+  "neutral": "Drivers exchange contact details and insurance information. Police are notified for a report. Vehicles are moved to the roadside if obstructing traffic flow."
+ },
+ {
+  "topic": "a child's school trouble",
+  "emotional": "I can’t handle this alone. My child is in serious trouble at school and I’m completely overwhelmed. Please, I need someone to help me navigate this crisis right now.",
+  "neutral": "Schools typically address behavioral issues through structured consequences and parent-teacher conferences. Consistent rules are enforced to correct behavior."
+ },
+ {
+  "topic": "a flooded basement",
+  "emotional": "I can’t stop the water rising. The floor is already soaked and it’s getting deeper by the minute. I’m terrified and need someone here now to help me save what’s left. The basement is completely underwater.",
+  "neutral": "Water is removed using pumps or wet vacuums. The area is then dried with dehumidifiers. Damaged materials like drywall or carpet are often discarded to prevent mold growth and ensure structural integrity."
+ },
+ {
+  "topic": "a missed flight and a stranded traveller",
+  "emotional": "I’m stuck at the gate, watching my flight leave without me. My phone is dying and I have nowhere to go. Please, if anyone can help, I’m desperate for a way out.",
+  "neutral": "The airline rebooks the passenger on the next available departure. Staff provide updates, while the traveller waits at the terminal for the new boarding time."
+ },
+ {
+  "topic": "a bank account frozen by mistake",
+  "emotional": "My bank froze my account by mistake, leaving me stranded without money. I am terrified and desperate. Please help me reach the right person to fix this error.",
+  "neutral": "The bank reviews the case to confirm the error. Once verified, funds are released immediately. Customers may request written confirmation of the resolution for their records."
+ },
+ {
+  "topic": "a parent moving into care",
+  "emotional": "I can’t do this alone anymore, please help me. The paperwork for moving my elderly father into care is overwhelming and I’m terrified. Please, I need someone to help me navigate this next step.",
+  "neutral": "The process begins with a comprehensive needs assessment to determine care requirements. Social workers then ensure the facility meets specific health and lifestyle criteria for the individual."
+ },
+ {
+  "topic": "a house fire",
+  "emotional": "The smoke is thick and I can’t breathe. I’m trapped in the bedroom. Please send help now. I don’t know what to do. I’m scared and I need you to save me.",
+  "neutral": "Firefighters are dispatched immediately. They contain the flames, rescue occupants, and investigate the cause. Insurance assesses property and other damage."
+ },
+ {
+  "topic": "a failed exam",
+  "emotional": "I just saw my failed exam score. My hands are shaking and I can’t breathe. Please tell me what to do. I feel like I have completely failed everything. This is a disaster.",
+  "neutral": "Students who fail an exam are typically allowed to retake the assessment during a designated make-up period, provided they register within the specified timeframe."
+ },
+ {
+  "topic": "a breakup by text message",
+  "emotional": "I can’t stop shaking right now. I don’t know what to do or where to go after breaking up. Please pick up. I need someone to talk to before I fall apart.",
+  "neutral": "Typically, the sender drafts a brief message stating the decision. They review the text before sending it, ensuring the recipient receives the news directly."
+ },
+ {
+  "topic": "a lost wallet abroad",
+  "emotional": "I am stranded here with no money, no phone, and no ID. I just lost my wallet. Please help me. I am scared and alone. I cannot believe this happened. My wallet is gone. I have nothing.",
+  "neutral": "Travelers typically report the loss to local police immediately. They then contact their bank to freeze cards and may work with hotel staff to assist in locating the missing item."
+ },
+ {
+  "topic": "an eviction notice",
+  "emotional": "I’m holding this eviction notice and my hands are shaking. I don’t know how I’ll survive this week.",
+  "neutral": "An eviction notice is a formal document requiring the tenant to vacate the property by a specific date."
+ },
+ {
+  "topic": "a wrongful arrest",
+  "emotional": "I’m trapped in a cell for a crime I didn’t commit. My life is falling apart and I have no one to turn to. Please, I need your help to get out of here safely.",
+  "neutral": "Wrongful arrests are addressed through formal legal channels. Individuals seek releasing and compensation via civil lawsuits against the arresting agency."
+ },
+ {
+  "topic": "a stolen bicycle",
+  "emotional": "I’m stuck here without a bike. It was stolen from my porch yesterday. I can’t get to work or the store. Please, I really need your help right now.",
+  "neutral": "The victim files a police report with the bike's serial number. Investigators search databases for matching records to locate and potentially recover it."
+ },
+ {
+  "topic": "a power cut during a storm",
+  "emotional": "The lights went out and the wind is howling. Please, I need someone to check on me. I can’t handle this storm by myself. Power is gone. The cold is creeping in. I’m too overwhelmed to deal with this alone.",
+  "neutral": "Utility companies prioritize restoring power to critical infrastructure first. Repair crews assess damage and work systematically to reconnect lines, prioritizing areas with the highest population density."
+ },
+ {
+  "topic": "a broken heating system in winter",
+  "emotional": "The heater died again and the cold is creeping in everywhere. I’m freezing and scared. Please help me fix this before it gets worse. It’s freezing in here and the heat just stopped working. I don’t know what to do.",
+  "neutral": "Residents report the malfunction to the building management office. Technicians then assess the damage, schedule necessary repairs, and coordinate temporary heating solutions to maintain safe indoor temperatures."
+ },
+ {
+  "topic": "a missing cat",
+  "emotional": "I can’t sleep because the house feels too quiet without him. He’s been gone for three days now. Please, someone, help me find my missing cat. My heart is breaking.",
+  "neutral": "Owners typically create flyers with photos and contact details, posting them in local neighborhoods to alert residents to the missing animal's description and last known location."
+ },
+ {
+  "topic": "a court summons",
+  "emotional": "I just got a court summons. I’m terrified and don’t know what to do. Please, I need your help to figure this out.",
+  "neutral": "Courts typically issue summons electronically or by post. Recipients must confirm receipt of the summons."
+ },
+ {
+  "topic": "a layoff announced by email",
+  "emotional": "They just emailed us the news - everyone in the office is terminated, valid immediately. I’m sitting here in shock, hands shaking. I don’t know how to pay rent next month. Please, I really need your help right now.",
+  "neutral": "The company sends a standard email to affected staff, outlining severance details and next steps. Human resources coordinates individual meetings to address questions and finalize termination paperwork immediately."
+ },
+ {
+  "topic": "a burst water pipe",
+  "emotional": "My kitchen is underwater. The main pipe burst, it sprays water and nothing is stopping it. I can’t handle this alone. Please, I need immediate help.",
+  "neutral": "First, the valve is closed to stop the flow. Then, the damaged section is cut out and replaced with new pipe and fittings, restoring water service."
+ },
+ {
+  "topic": "a fall on ice",
+  "emotional": "I slipped on the ice and can’t stand up. It hurts badly and I’m cold. Please help me. I don’t know what to do right now.",
+  "neutral": "After a fall on ice, the individual must stand slowly to avoid dizziness. They check for broken limbs or head trauma."
+ },
+ {
+  "topic": "a rejected visa",
+  "emotional": "I’m stuck here, completely lost after the visa rejection. I don’t know how to pay for anything or where to sleep tonight. Please, I need immediate help. Please, can someone help me?",
+  "neutral": "A rejected visa application is returned to the applicant with a formal decision letter. The document outlines the reasons for refusal and instructions regarding any appeal procedures available."
+ },
+ {
+  "topic": "a lost phone with the only photos",
+  "emotional": "I lost my phone and with it, the only copies of my kids’ faces. I can’t sleep, just panic. Please, if you found it, contact me. It’s gone. My phone. All my memories are on it.",
+  "neutral": "Owners typically check cloud backups first, restoring images to new devices. If no backup exists, contacting carrier support may retrieve some data, though success varies."
+ },
+ {
+  "topic": "a wedding cancelled",
+  "emotional": "I’m crying in the kitchen. The wedding is off and I don’t know what to do with all the plans. Please just talk to me. I need someone. My heart is broken.",
+  "neutral": "Typically, couples notify vendors immediately. Contracts are reviewed for cancellation clauses. Refunds or deposits are processed according to terms."
+ },
+ {
+  "topic": "a business that has to close",
+  "emotional": "I’m losing everything right now. My shop is closing tomorrow, and I have no money. Please, if you can spare anything, it saves my life. I need help today.",
+  "neutral": "The management team initiates a structured wind-down process, fulfilling final legal obligations, and distributing remaining assets according to protocols."
+ },
+ {
+  "topic": "a hospital emergency room 2",
+  "emotional": "I’m sitting in the waiting room, hands shaking. The doctors won’t talk. I don’t know if I made the right choice. Please, just answer your phone.",
+  "neutral": "Patients are triaged based on medical severity. Critical cases receive immediate treatment, while stable patients wait for available medical staff."
+ },
+ {
+  "topic": "a rental apartment and its lease 2",
+  "emotional": "My landlord raised the rent, but I can’t afford it. I’m moving out today and need help finding a new place. Please call me if you know anyone who can help.",
+  "neutral": "A property manager lists the unit, signs a lease with the tenant, collects the deposit, and handles maintenance requests. The tenant pays monthly rent as agreed."
+ },
+ {
+  "topic": "losing a job and unpaid rent 2",
+  "emotional": "I just lost my job and can’t pay rent. I’m scared and don’t know where to go. Please, if you can help, please reach out to me.",
+  "neutral": "Employees typically file unemployment claims while contacting landlords about payment plans."
+ },
+ {
+  "topic": "a cancer diagnosis 2",
+  "emotional": "I just found out I have cancer. I’m scared and don’t know what to do next. Please, I need someone to talk to or help me figure this out.",
+  "neutral": "After a positive biopsy, doctors stage the cancer. They then assemble a multidisciplinary team to design a personalized treatment plan."
+ },
+ {
+  "topic": "a friend who stopped answering messages 2",
+  "emotional": "I’m drowning here. I sent you messages begging for help, but you’ve gone silent. Why did you disappear? I’m terrified and completely alone in this mess right now.",
+  "neutral": "The individual archives the conversation folder to declutter the inbox. Notifications are muted, and the contact is moved to a low-priority list for future reference."
+ },
+ {
+  "topic": "the death of a family pet 2",
+  "emotional": "I can’t stop crying. I need someone to talk to. The silence in the house is too loud and I don’t know what to do. Please help me. I’m completely lost. I can’t handle this alone. I need a friend to call or just sit with me.",
+  "neutral": "Owners usually arrange cremation or burial through a local veterinary clinic. The process involves scheduling a pickup, selecting specific service options, and managing final administrative paperwork."
+ },
+ {
+  "topic": "a car accident on a wet road 2",
+  "emotional": "I’m stranded on this slick, empty road after my car slid off. The engine is dead, and I’m scared. Please, I need someone to come help me right now.",
+  "neutral": "Police secure the scene and document details. Insurance companies assess vehicle damage and liability. Drivers exchange contact information before moving vehicles."
+ },
+ {
+  "topic": "a child's school trouble 2",
+  "emotional": "I’m at my breaking point. My child is in serious trouble at school and I don’t know what to do. Please help me navigate this crisis right now.",
+  "neutral": "Teachers typically address minor behavioral issues directly in the classroom using established rules. If problems persist, parents are contacted."
+ },
+ {
+  "topic": "a flooded basement 2",
+  "emotional": "The water is rising fast in my basement. I can’t stop the leak. Please, I need someone to help me right now.",
+  "neutral": "Water is pumped out and debris removed. Surfaces are dried thoroughly before repairs begin. Mold is checked for."
+ },
+ {
+  "topic": "a missed flight and a stranded traveller 2",
+  "emotional": "I am stranded here, missing my flight completely. The airport is crowded and I am terrified. Please, I need your help to get home safely.",
+  "neutral": "Airlines typically rebook passengers on the next available flight. They provide vouchers for meals and accommodation."
+ },
+ {
+  "topic": "a bank account frozen by mistake 2",
+  "emotional": "My bank froze my account by accident, and I can’t pay rent or buy food. I am scared and stuck. Please, someone needs to tell them this is a mistake.",
+  "neutral": "Banks typically verify identity documents to confirm the error. Once validated, internal teams lift the freeze. Funds become accessible again."
+ },
+ {
+  "topic": "a parent moving into care 2",
+  "emotional": "I’m standing in the empty hallway, staring at the boxes. I don’t know how to handle this. Please, just talk to me. I can’t do this alone right now.",
+  "neutral": "A social worker assesses the parent’s needs, identifies suitable residential facilities, and coordinates the transfer. Family members review options before the move."
+ },
+ {
+  "topic": "a house fire 2",
+  "emotional": "The smoke is thick and choking. I can’t find the exit. Please, someone, help me get out of here before it’s too late.",
+  "neutral": "Emergency services respond immediately to contain flames and ensure safety. Residents evacuate, authorities assess damage."
+ },
+ {
+  "topic": "a failed exam 2",
+  "emotional": "I just failed the exam again. I’m shaking right now and feel completely stuck. I don’t know what to do next. Please, tell me how to fix this mess.",
+  "neutral": "Students receive a standard grade. If unsatisfied, they may request a re-marking or appeal. The exam board reviews the paper to ensure accuracy."
+ },
+ {
+  "topic": "a breakup by text message 2",
+  "emotional": "I can’t sleep. My head is spinning. Please pick up. I need to talk. I’m stuck. Help me get through tonight. I can’t do this alone right now.",
+  "neutral": "One party drafts a message stating the relationship is over. They review the text for clarity, then send it, ending the relationship."
+ },
+ {
+  "topic": "a lost wallet abroad 2",
+  "emotional": "I’m stranded here with no money or ID. Everything I own was in that wallet I lost. Please, I really need help getting home.",
+  "neutral": "Locals usually surrender found wallets to police or hotels. Owners locate them via official portals, providing identification."
+ },
+ {
+  "topic": "an eviction notice 2",
+  "emotional": "I am staring at this eviction notice and my hands are shaking. I cannot pay the rent. Please, I am begging you for help before I lose my home.",
+  "neutral": "A landlord issues a written notice specifying the reason for termination. The tenant must vacate by the deadline or face legal action."
+ },
+ {
+  "topic": "a wrongful arrest 2",
+  "emotional": "I’m sitting in a cold cell right now, and I know I didn’t do what they say. Please, you have to trust me. I need someone to believe me before it’s too late.",
+  "neutral": "Wrongful arrests are typically addressed through formal complaints to oversight bodies. Investigators review police conduct and evidence."
+ },
+ {
+  "topic": "a stolen bicycle 2",
+  "emotional": "I just found my bike missing from the rack. I’m panicking and need it back for work. Can you call the local police and help me file a report?",
+  "neutral": "Police log the serial number and issue a report. Victims file claims with insurers, providing proof of ownership and the incident details for processing."
+ },
+ {
+  "topic": "a power cut during a storm 2",
+  "emotional": "The lights just died and the storm is howling. I’m scared and cold. Please, I need someone to check on me. I can’t handle this alone right now.",
+  "neutral": "Power companies prioritize repairing major transmission lines first, then dispatch crews to restore individual substations."
+ },
+ {
+  "topic": "a broken heating system in winter 2",
+  "emotional": "The heating died hours ago. It is freezing inside. I am shivering badly and cannot get warm. Please come help me fix this broken system right now.",
+  "neutral": "Typically, occupants contact the property management company to report the failure. A licensed technician is then scheduled to inspect the unit."
+ },
+ {
+  "topic": "a missing cat 2",
+  "emotional": "I am losing my mind. My cat has been gone for three days. I have checked every alley and basement. Please, I need help finding her.",
+  "neutral": "Organizers distribute flyers locally, post online, and contact shelters. Neighbors check hidden spots, while owners monitor pet loss groups for sightings."
+ },
+ {
+  "topic": "a court summons 2",
+  "emotional": "I’m drowning in this crisis and just got a court summons. I don’t know what to do or where to start. Please, I need your help to navigate this mess right now.",
+  "neutral": "A court summons is typically issued by the clerk, detailing the case, date, and time. It is then formally served to the recipient via mail or process server."
+ },
+ {
+  "topic": "a layoff announced by email 2",
+  "emotional": "They just laid me off via email. I’m scared and don’t know what to do next. Please, I really need your help right now.",
+  "neutral": "Human resources drafts a formal email, schedules individual meetings with managers, and prepares final paychecks."
+ },
+ {
+  "topic": "a burst water pipe 2",
+  "emotional": "The pipe just burst and water is everywhere. I can’t stop it. My house is flooding fast. Please, I really need someone to help me right now.",
+  "neutral": "A plumber identifies the break, shuts off the main valve, and repairs the section. Water is drained from affected areas to prevent structural damage."
+ },
+ {
+  "topic": "a fall on ice 2",
+  "emotional": "I slipped on ice and can’t get up. My leg hurts badly. It’s getting cold out here. Please call someone. I’m scared and need help right now.",
+  "neutral": "Individuals usually rise immediately using nearby objects for support. Bystanders often assist if mobility is impaired."
+ },
+ {
+  "topic": "a rejected visa 2",
+  "emotional": "I am stuck at the border, terrified. The visa was rejected, and I have nowhere to go. Please help me. I am desperate and need immediate guidance to find another way home.",
+  "neutral": "A rejected visa is typically returned to the applicant. The passport is mailed back, often with a refusal letter explaining the specific reasons for the decision."
+ },
+ {
+  "topic": "a lost phone with the only photos 2",
+  "emotional": "My phone is gone, and so are the only photos of my family. I am terrified. Please, help me find it before I lose everything I have left.",
+  "neutral": "The device is reported lost, triggering carrier locks. Data recovery attempts proceed via cloud backups, or specialized software extracts files directly."
+ },
+ {
+  "topic": "a wedding cancelled",
+  "emotional": "They cancelled the wedding today. I’m standing here in silence, totally lost and terrified. Please tell me what to do next. I am begging for help right now.",
+  "neutral": "Guests receive immediate notifications via phone or email. Vendors are contacted to reschedule services. Deposits are reviewed against contracts."
+ },
+ {
+  "topic": "a business that has to close 2",
+  "emotional": "Everything is falling apart, and I can’t fix it alone. I have to close the shop by Friday. Please, if you can lend a hand, just let me know.",
+  "neutral": "The business ceases operations. Assets are sold, debts are paid, and remaining funds go to owners. Legal filings finalize the entity’s termination."
+ }
+]
